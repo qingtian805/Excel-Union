@@ -6,4 +6,6 @@ readme = "README.md"
 requires-python = "~=3.8"
 dependencies = [
     "pyexcel>=0.7.3",
+    "pyexcel-xls>=0.7.1",
+    "pyexcel-xlsx>=0.6.1",
 ]
